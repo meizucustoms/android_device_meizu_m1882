@@ -10,3 +10,16 @@ vendor/firmware/mzifaa.b04
 vendor/firmware/mzifaa.b05
 vendor/firmware/mzifaa.b06
 vendor/firmware/mzifaa.b07
+
+# Vibration firmware (aw8691)
+vendor/firmware/aw_165hz.bin
+vendor/firmware/aw_166hz.bin
+vendor/firmware/aw_167hz.bin
+vendor/firmware/aw_168hz.bin
+vendor/firmware/aw_169hz.bin
+vendor/firmware/aw_170hz.bin
+vendor/firmware/aw_171hz.bin
+vendor/firmware/aw_172hz.bin
+vendor/firmware/aw_173hz.bin
+vendor/firmware/aw_174hz.bin
+vendor/firmware/aw_175hz.bin
