@@ -16,3 +16,16 @@ vendor/etc/sensors/config/bh1726_0.json
 vendor/etc/sensors/config/config_list.txt
 vendor/etc/sensors/config/sdm845_bh1726_0.json
 vendor/etc/sensors/config/sdm845_icm206xx_0.json
+
+# Vibration firmware (aw8691)
+vendor/firmware/aw_165hz.bin
+vendor/firmware/aw_166hz.bin
+vendor/firmware/aw_167hz.bin
+vendor/firmware/aw_168hz.bin
+vendor/firmware/aw_169hz.bin
+vendor/firmware/aw_170hz.bin
+vendor/firmware/aw_171hz.bin
+vendor/firmware/aw_172hz.bin
+vendor/firmware/aw_173hz.bin
+vendor/firmware/aw_174hz.bin
+vendor/firmware/aw_175hz.bin
