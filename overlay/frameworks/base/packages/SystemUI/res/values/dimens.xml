@@ -7,4 +7,7 @@
 <resources>
     <!-- The absolute side margins of quick settings -->
     <dimen name="rounded_corner_content_padding">46px</dimen>
+
+    <!-- Microns per pixel (68x136 mm panel at 1080x2160), sizes the UDFPS icon -->
+    <item name="pixel_pitch" format="float" type="dimen">62.96</item>
 </resources>
