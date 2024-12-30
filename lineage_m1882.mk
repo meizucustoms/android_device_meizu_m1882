@@ -16,12 +16,8 @@ PRODUCT_BRAND := Meizu
 PRODUCT_MODEL := 16th
 PRODUCT_MANUFACTURER := Meizu
 
-PRODUCT_SYSTEM_NAME := meizu_16th_CN
-
-BUILD_FINGERPRINT := "Meizu/meizu_16th_CN/16th:8.1.0/OPM1.171019.026/1594833800:user/release-keys"
-
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="meizu-user meizu_16th_CN 16th:8.1.0 OPM1.171019.026 1619184508:user release-keys" \
-    TARGET_PRODUCT="m1882"
+    BuildDesc="meizu-user meizu_16th_CN 16th:8.1.0 OPM1.171019.026 1619184508:user release-keys" \
+    BuildFingerprint=Meizu/meizu_16th_CN/16th:8.1.0/OPM1.171019.026/1594833800:user/release-keys
 
 PRODUCT_GMS_CLIENTID_BASE := android-meizu
