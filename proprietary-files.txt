@@ -1,0 +1,7 @@
+# Device proprietary files - from Meizu/meizu_16th_CN/16th:8.1.0/OPM1.171019.026/1594833800:user/release-keys (Flyme 8.1.9.0A)
+
+# Sensors
+vendor/etc/sensors/config/bh1726_0.json
+vendor/etc/sensors/config/config_list.txt
+vendor/etc/sensors/config/sdm845_bh1726_0.json
+vendor/etc/sensors/config/sdm845_icm206xx_0.json

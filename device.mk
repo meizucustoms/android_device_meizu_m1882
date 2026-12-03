@@ -14,3 +14,6 @@ PRODUCT_PACKAGES += \
 
 # Inherit from sdm845-common
 $(call inherit-product, device/meizu/sdm845-common/sdm845.mk)
+
+# Inherit from the proprietary version
+$(call inherit-product, vendor/meizu/m1882/m1882-vendor.mk)

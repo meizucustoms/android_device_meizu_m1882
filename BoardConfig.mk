@@ -18,3 +18,6 @@ TARGET_KERNEL_CONFIG += vendor/meizu/m1882.config
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+
+# Inherit from the proprietary version
+include vendor/meizu/m1882/BoardConfigVendor.mk
