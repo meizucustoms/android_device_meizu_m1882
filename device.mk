@@ -13,5 +13,12 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     WifiOverlayM1882
 
+# Sensors
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sensors/bh1726_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/bh1726_0.json \
+    $(LOCAL_PATH)/configs/sensors/config_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/config_list.txt \
+    $(LOCAL_PATH)/configs/sensors/sdm845_bh1726_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sdm845_bh1726_0.json \
+    $(LOCAL_PATH)/configs/sensors/sdm845_icm206xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sdm845_icm206xx_0.json
+
 # Inherit from sdm845-common
 $(call inherit-product, device/meizu/sdm845-common/sdm845.mk)
