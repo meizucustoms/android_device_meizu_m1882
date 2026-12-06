@@ -1,0 +1,12 @@
+# Device proprietary files - from Flyme 8.1.9.0A stable package
+
+# IFAA
+vendor/firmware/mzifaa.mdt
+vendor/firmware/mzifaa.b00
+vendor/firmware/mzifaa.b01
+vendor/firmware/mzifaa.b02
+vendor/firmware/mzifaa.b03
+vendor/firmware/mzifaa.b04
+vendor/firmware/mzifaa.b05
+vendor/firmware/mzifaa.b06
+vendor/firmware/mzifaa.b07
