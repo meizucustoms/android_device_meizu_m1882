@@ -1,5 +1,16 @@
 # Device proprietary files - from Meizu/meizu_16th_CN/16th:8.1.0/OPM1.171019.026/1594833800:user/release-keys (Flyme 8.1.9.0A)
 
+# IFAA
+vendor/firmware/mzifaa.b00
+vendor/firmware/mzifaa.b01
+vendor/firmware/mzifaa.b02
+vendor/firmware/mzifaa.b03
+vendor/firmware/mzifaa.b04
+vendor/firmware/mzifaa.b05
+vendor/firmware/mzifaa.b06
+vendor/firmware/mzifaa.b07
+vendor/firmware/mzifaa.mdt
+
 # Sensors
 vendor/etc/sensors/config/bh1726_0.json
 vendor/etc/sensors/config/config_list.txt
