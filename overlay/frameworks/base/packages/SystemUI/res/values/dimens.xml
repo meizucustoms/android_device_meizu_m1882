@@ -10,4 +10,7 @@
 
     <!-- Microns per pixel (68x136 mm panel at 1080x2160), sizes the UDFPS icon -->
     <item name="pixel_pitch" format="float" type="dimen">62.96</item>
+
+    <!-- Location on the screen of the center of the physical power button. -->
+    <dimen name="physical_power_button_center_screen_location_y">754px</dimen>
 </resources>
