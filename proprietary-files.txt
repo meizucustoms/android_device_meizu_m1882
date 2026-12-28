@@ -29,3 +29,8 @@ vendor/firmware/aw_172hz.bin
 vendor/firmware/aw_173hz.bin
 vendor/firmware/aw_174hz.bin
 vendor/firmware/aw_175hz.bin
+
+# Thermal
+vendor/etc/thermal.high.conf
+vendor/etc/thermal.low.conf
+vendor/etc/thermal.mid.conf
